@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mon Portfolio</h1>
+    <p>Bienvenue dans ma galerie de créations graphiques ✨</p>
+  </header>
+
+  <main class="gallery">
+    <div class="item">
+      <img src="images/projet1.jpg" alt="Projet 1">
+      <p>Affiche publicitaire</p>
+    </div>
+    <div class="item">
+      <img src="images/projet2.png" alt="Projet 2">
+      <p>Logo design</p>
+    </div>
+    <div class="item">
+      <img src="images/projet3.jpg" alt="Projet 3">
+      <p>Illustration</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Mon Portfolio</p>
+  </footer>
+</body>
+</html>
